@@ -11,7 +11,6 @@ st.set_page_config(page_title="AI Quiz Generator", page_icon="🧠", layout="cen
 st.title("🧠 AI Quiz Generator")
 st.caption("Powered by Google Gemini Free API")
 
-# Get API key from Streamlit Secrets, environment, or sidebar input
 default_key = ""
 try:
     default_key = st.secrets.get("GEMINI_API_KEY", "")
@@ -28,7 +27,7 @@ api_key = st.sidebar.text_input(
 model_name = st.sidebar.selectbox(
     "Model",
     options=[
-        "gemini-2.5-flash",
+        "gemini-3.5-flash-lite",
         "gemini-2.5-flash-lite",
     ],
     index=0,
